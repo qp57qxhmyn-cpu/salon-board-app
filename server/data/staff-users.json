@@ -1,0 +1,79 @@
+[
+  {
+    "username": "T000945918",
+    "displayName": "小嶋　秀明",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T000945918",
+      "stylistName": "小嶋　秀明",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T000850388",
+    "displayName": "三好　菜月",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T000850388",
+      "stylistName": "三好　菜月",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T000965568",
+    "displayName": "中島　鈴菜",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T000965568",
+      "stylistName": "中島　鈴菜",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T001034931",
+    "displayName": "村上　佳子",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T001034931",
+      "stylistName": "村上　佳子",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T001072622",
+    "displayName": "鳥井原　隼人",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T001074245",
+    "displayName": "太田　光貴",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T001074245",
+      "stylistName": "太田　光貴",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  },
+  {
+    "username": "T001085028",
+    "displayName": "tasty　bloom",
+    "password": "bloom4949",
+    "salonDefaults": {
+      "stylistId": "T001085028",
+      "stylistName": "tasty　bloom",
+      "couponId": "",
+      "couponTitle": ""
+    }
+  }
+]

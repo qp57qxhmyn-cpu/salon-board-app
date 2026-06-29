@@ -1,0 +1,72 @@
+<svg width="900" height="1800" viewBox="0 0 900 1800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgB" x1="90" y1="60" x2="760" y2="1710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F4EF"/>
+      <stop offset="0.58" stop-color="#E6E5DD"/>
+      <stop offset="1" stop-color="#D8DDD8"/>
+    </linearGradient>
+    <linearGradient id="panelB" x1="120" y1="120" x2="760" y2="1660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFCF9" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F5F6F2" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="buttonB" x1="150" y1="700" x2="600" y2="1320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#30584D"/>
+      <stop offset="1" stop-color="#48796B"/>
+    </linearGradient>
+    <filter id="shadowB" x="70" y="74" width="760" height="1650" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#2C4038" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1800" fill="url(#bgB)"/>
+  <rect x="0" y="0" width="900" height="1800" fill="url(#bgB)"/>
+  <circle cx="740" cy="168" r="128" fill="#D5E4DC"/>
+  <circle cx="146" cy="1688" r="156" fill="#E7DCCB"/>
+  <g filter="url(#shadowB)">
+    <rect x="110" y="104" width="680" height="1570" rx="62" fill="url(#panelB)"/>
+    <rect x="370" y="130" width="160" height="18" rx="9" fill="#D9DDD6"/>
+
+    <rect x="144" y="170" width="612" height="176" rx="30" fill="#315348"/>
+    <text x="178" y="228" fill="#DCECE4" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="4">BACKGROUND POSTING</text>
+    <text x="178" y="286" fill="white" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="42" font-weight="800">写真を入れて、あとは</text>
+    <text x="178" y="334" fill="white" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="42" font-weight="800">裏で投稿する業務アプリ</text>
+
+    <rect x="144" y="380" width="290" height="108" rx="30" fill="#F9FCFA" stroke="#D8E5DE"/>
+    <text x="176" y="426" fill="#5B7168" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="20" font-weight="800">ログイン中</text>
+    <text x="176" y="468" fill="#22302B" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="32" font-weight="800">鳥井原 隼人</text>
+    <rect x="452" y="380" width="304" height="108" rx="30" fill="#F9FCFA" stroke="#D8E5DE"/>
+    <text x="484" y="426" fill="#5B7168" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="20" font-weight="800">現在の状態</text>
+    <text x="484" y="468" fill="#22302B" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="32" font-weight="800">投稿候補 7件 読込済み</text>
+
+    <rect x="144" y="528" width="612" height="354" rx="34" fill="#FBFCFA" stroke="#D9E0DA"/>
+    <text x="178" y="586" fill="#22302B" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="34" font-weight="800">Step 1 写真をアップロード</text>
+    <text x="178" y="628" fill="#65776F" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22">現場で一番多い操作を最優先で、上から順に押すだけにした構成。</text>
+    <rect x="178" y="676" width="266" height="96" rx="28" fill="url(#buttonB)"/>
+    <text x="247" y="735" fill="white" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="28" font-weight="800">カメラで撮る</text>
+    <rect x="458" y="676" width="266" height="96" rx="28" fill="#EFF4F1"/>
+    <text x="535" y="735" fill="#30584D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="28" font-weight="800">写真を選ぶ</text>
+    <rect x="178" y="804" width="150" height="26" rx="13" fill="#E6ECE8"/>
+    <rect x="342" y="804" width="214" height="26" rx="13" fill="#E6ECE8"/>
+    <rect x="570" y="804" width="124" height="26" rx="13" fill="#E6ECE8"/>
+
+    <rect x="144" y="916" width="612" height="222" rx="32" fill="#F8FBF9" stroke="#D9E0DA"/>
+    <text x="178" y="972" fill="#22302B" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="33" font-weight="800">Step 2 投稿者とクーポン</text>
+    <rect x="178" y="1012" width="244" height="38" rx="19" fill="#E6ECE8"/>
+    <rect x="178" y="1066" width="244" height="30" rx="15" fill="#E6ECE8"/>
+    <rect x="450" y="1012" width="244" height="38" rx="19" fill="#E6ECE8"/>
+    <rect x="450" y="1066" width="196" height="30" rx="15" fill="#E6ECE8"/>
+
+    <rect x="144" y="1172" width="612" height="268" rx="34" fill="#22302B"/>
+    <text x="178" y="1232" fill="#BFD4CB" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="4">FAST ACTIONS</text>
+    <rect x="178" y="1264" width="176" height="94" rx="28" fill="#F7FBF9"/>
+    <text x="214" y="1321" fill="#30584D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="27" font-weight="800">AIで下書き</text>
+    <rect x="370" y="1264" width="142" height="94" rx="28" fill="#DCE8E2"/>
+    <text x="408" y="1321" fill="#30584D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="24" font-weight="800">デモ</text>
+    <rect x="528" y="1264" width="196" height="94" rx="28" fill="url(#buttonB)"/>
+    <text x="555" y="1321" fill="white" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="24" font-weight="800">バックグラウンド投稿</text>
+    <text x="178" y="1404" fill="#D5E4DC" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22">完了したら通知して、履歴で状況を追える構成。</text>
+
+    <rect x="144" y="1476" width="612" height="136" rx="30" fill="#F7FBF9" stroke="#D5E4DC"/>
+    <text x="178" y="1534" fill="#30584D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="28" font-weight="800">投稿中 1件 / 完了したら通知します</text>
+    <text x="178" y="1576" fill="#65776F" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="21">日々の運用を前提に、状態と次の操作がぶれない案。</text>
+  </g>
+</svg>

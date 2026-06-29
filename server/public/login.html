@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Auto Blog Studio スタッフログイン" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Auto Blog Studio" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23000' width='192' height='192'/%3E%3Ctext x='50%25' y='50%25' font-size='80' fill='%23fff' text-anchor='middle' dy='.3em' font-family='system-ui'%3EAI%3C/text%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%23000' width='180' height='180'/%3E%3Ctext x='50%25' y='50%25' font-size='80' fill='%23fff' text-anchor='middle' dy='.3em' font-family='system-ui'%3EAI%3C/text%3E%3C/svg%3E" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Staff Login | Auto Blog Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="login-body">
+    <main class="login-shell">
+      <section class="login-grid">
+        <article class="login-panel">
+          <div class="login-panel-head">
+            <p class="eyebrow">Staff Only Access</p>
+            <h1>Auto Blog Studio</h1>
+            <p class="login-subtitle">スタッフ専用ブログ投稿サイト</p>
+            <p class="login-copy">
+              写真アップロードから AI 下書き作成、Salon Board 投稿までをスタッフだけが使える専用入口です。
+              スタッフごとのIDでログインすると、投稿者やクーポンの初期値もスタッフ別に記憶できます。
+            </p>
+          </div>
+
+          <form id="loginForm" class="login-form">
+            <label class="field">
+              <span>スタッフ名 または ID</span>
+              <input
+                id="usernameInput"
+                name="username"
+                type="text"
+                autocomplete="username"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                enterkeyhint="next"
+                placeholder="例: 鳥井原 隼人"
+                required
+              />
+            </label>
+
+            <label class="field">
+              <span>パスワード</span>
+              <input
+                id="passwordInput"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                enterkeyhint="go"
+                placeholder="スタッフ専用パスワード"
+                required
+              />
+            </label>
+
+            <div class="action-row">
+              <button id="loginButton" class="button primary login-submit" type="submit">
+                ログインして始める
+              </button>
+            </div>
+
+            <p id="loginStatus" class="login-status"></p>
+          </form>
+        </article>
+
+        <aside class="login-aside">
+          <p class="eyebrow">Portal Guide</p>
+          <h2>スマホで迷わず、そのまま投稿準備まで進めるための入口です</h2>
+
+          <div class="login-feature-stack">
+            <article class="login-feature-card">
+              <span class="login-feature-step">01</span>
+              <strong>写真アップロードだけで開始</strong>
+              <p>スタッフは施術写真を追加するだけで、下書き作成まで進めます。</p>
+            </article>
+            <article class="login-feature-card">
+              <span class="login-feature-step">02</span>
+              <strong>AI 文案はあとから改善</strong>
+              <p>運用しながらタイトルや本文のトーンを少しずつ調整できます。</p>
+            </article>
+            <article class="login-feature-card">
+              <span class="login-feature-step">03</span>
+              <strong>履歴と再投稿も同じ入口</strong>
+              <p>投稿の成功・失敗・見直しまでスタッフサイトで追えます。</p>
+            </article>
+          </div>
+
+          <p class="login-hint">
+            社内・店舗スタッフだけが使う想定なので、ログイン情報は店内メンバーで管理してください。
+            スタッフ名や Salon Board ひも付けは <code>server/data/staff-users.json</code> で整えられます。
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="/login.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/service-worker.js')
+          .then((registration) => {
+            console.log('Service Worker registered:', registration);
+          })
+          .catch((error) => {
+            console.log('Service Worker registration failed:', error);
+          });
+      }
+    </script>
+  </body>
+</html>

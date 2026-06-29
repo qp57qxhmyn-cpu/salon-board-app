@@ -1,0 +1,65 @@
+<svg width="900" height="1800" viewBox="0 0 900 1800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgC" x1="86" y1="92" x2="770" y2="1704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF7F2"/>
+      <stop offset="0.5" stop-color="#F0E6DB"/>
+      <stop offset="1" stop-color="#E4D7C8"/>
+    </linearGradient>
+    <linearGradient id="heroC" x1="140" y1="160" x2="740" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A221E"/>
+      <stop offset="1" stop-color="#45352C"/>
+    </linearGradient>
+    <linearGradient id="panelC" x1="128" y1="470" x2="750" y2="1660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFC" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#FBF7F2" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="buttonC" x1="178" y1="1198" x2="726" y2="1418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BC744E"/>
+      <stop offset="1" stop-color="#D89D74"/>
+    </linearGradient>
+    <filter id="shadowC" x="72" y="74" width="756" height="1654" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#452D20" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1800" fill="url(#bgC)"/>
+  <path d="M0 0H900V330C801 280 686 256 573 264C448 273 335 351 199 347C133 345 67 324 0 281V0Z" fill="#F7EFE5"/>
+  <circle cx="716" cy="238" r="114" fill="#E2C9B4" fill-opacity="0.6"/>
+  <g filter="url(#shadowC)">
+    <rect x="110" y="104" width="680" height="1570" rx="62" fill="url(#panelC)"/>
+    <rect x="370" y="130" width="160" height="18" rx="9" fill="#DCCFC2"/>
+
+    <rect x="144" y="164" width="612" height="320" rx="36" fill="url(#heroC)"/>
+    <text x="178" y="224" fill="#D7B79A" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="5">EDITORIAL ATELIER</text>
+    <text x="178" y="304" fill="white" font-family="Iowan Old Style, Yu Mincho, serif" font-size="58" font-weight="700">作品感を残しながら</text>
+    <text x="178" y="368" fill="white" font-family="Iowan Old Style, Yu Mincho, serif" font-size="58" font-weight="700">投稿までを整える</text>
+    <text x="178" y="430" fill="#D7CAC1" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="23">高級感のある雰囲気で、写真の見え方を主役にしたサロン向け案</text>
+
+    <rect x="144" y="520" width="612" height="140" rx="28" fill="#FFF8F1" stroke="#E8DACC"/>
+    <text x="178" y="576" fill="#8E4B2D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22" font-weight="800">NOW WORKING</text>
+    <text x="178" y="620" fill="#231A16" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="32" font-weight="800">写真と投稿準備だけを大きく見せる</text>
+
+    <rect x="144" y="700" width="612" height="274" rx="34" fill="#FFFCF8" stroke="#E8DACC"/>
+    <text x="178" y="758" fill="#231A16" font-family="Iowan Old Style, Yu Mincho, serif" font-size="34" font-weight="700">Photo First Layout</text>
+    <rect x="178" y="796" width="244" height="138" rx="28" fill="#E5D4C3"/>
+    <rect x="438" y="796" width="126" height="138" rx="28" fill="#F0E4D8"/>
+    <rect x="580" y="796" width="114" height="138" rx="28" fill="#D9C0AA"/>
+
+    <rect x="144" y="1012" width="612" height="190" rx="32" fill="#FFF8F1" stroke="#E8DACC"/>
+    <text x="178" y="1068" fill="#231A16" font-family="Iowan Old Style, Yu Mincho, serif" font-size="33" font-weight="700">Salon Board Sync</text>
+    <text x="178" y="1108" fill="#6F6258" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="22">投稿者は自動で合うようにして、スタッフは写真と仕上がりだけに集中。</text>
+    <rect x="178" y="1144" width="232" height="24" rx="12" fill="#EDE1D5"/>
+    <rect x="426" y="1144" width="232" height="24" rx="12" fill="#EDE1D5"/>
+
+    <rect x="144" y="1236" width="612" height="240" rx="34" fill="#FFFDFC" stroke="#E8DACC"/>
+    <text x="178" y="1292" fill="#231A16" font-family="Iowan Old Style, Yu Mincho, serif" font-size="33" font-weight="700">Refined Actions</text>
+    <rect x="178" y="1328" width="178" height="96" rx="30" fill="#EFE5DA"/>
+    <text x="223" y="1386" fill="#8E4B2D" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="25" font-weight="800">AI下書き</text>
+    <rect x="374" y="1328" width="132" height="96" rx="30" fill="#2E241F"/>
+    <text x="410" y="1386" fill="#F4E5D7" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="24" font-weight="800">デモ</text>
+    <rect x="524" y="1328" width="200" height="96" rx="30" fill="url(#buttonC)"/>
+    <text x="559" y="1386" fill="white" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="24" font-weight="800">バックグラウンド投稿</text>
+
+    <rect x="144" y="1508" width="612" height="104" rx="28" fill="#2A221E"/>
+    <text x="178" y="1572" fill="#F0DFD0" font-family="Avenir Next, Hiragino Sans, sans-serif" font-size="28" font-weight="800">完了したら通知して、履歴で結果を確認</text>
+  </g>
+</svg>

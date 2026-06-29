@@ -1,0 +1,548 @@
+[
+  {
+    "id": "post_mqz25qhj_cf70b47c",
+    "createdAt": "2026-06-29T10:11:33.847Z",
+    "updatedAt": "2026-06-29T10:23:09.289Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mqz25qhg_2d894889",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mqz25qhc_307ce06f/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mqz25qhc_307ce06f/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-24",
+      "couponTitle": "満足度No.1【大人の美髪エステコース】カット＋髪質改善カラー＋内部補修Tr"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "Salon Board のログインページに接続できませんでした。ブラウザで https://salonboard.com/login/ が開けるか確認してください。",
+    "postResult": null
+  },
+  {
+    "id": "post_mqz1ql49_b59b235e",
+    "createdAt": "2026-06-29T09:59:47.049Z",
+    "updatedAt": "2026-06-29T10:05:14.430Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mqz1ql47_b7b0cf66",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mqz1ql42_55f3f5db/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mqz1ql42_55f3f5db/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-24",
+      "couponTitle": "満足度No.1【大人の美髪エステコース】カット＋髪質改善カラー＋内部補修Tr"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL02",
+      "categoryLabel": "おすすめスタイル",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForLoadState: Timeout 60000ms exceeded.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmyodkjk_d6f23f10",
+    "createdAt": "2026-03-20T09:06:55.424Z",
+    "updatedAt": "2026-03-20T09:09:48.635Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmyodkjk_25d8ea6a",
+        "fileName": "01-img_7259.jpg",
+        "mimeType": "image/jpeg",
+        "size": 4099081,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmyodki5_88e3fe67/01-img_7259.jpg",
+        "publicPath": "/uploads/upload_mmyodki5_88e3fe67/01-img_7259.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-24",
+      "couponTitle": "満足度No.1【大人の美髪エステコース】カット＋髪質改善カラー＋内部補修Tr"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "Salon Board の画面読み込みがタイムアウトしました。通信状況を確認して、もう一度試してください。",
+    "postResult": null
+  },
+  {
+    "id": "post_mmygrfe9_dd78eb84",
+    "createdAt": "2026-03-20T05:33:45.009Z",
+    "updatedAt": "2026-03-20T05:36:21.253Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmygrfe7_33156c6f",
+        "fileName": "01-img_7159.jpg",
+        "mimeType": "image/jpeg",
+        "size": 4983384,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmygrfcr_83ebd5da/01-img_7159.jpg",
+        "publicPath": "/uploads/upload_mmygrfcr_83ebd5da/01-img_7159.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-14",
+      "couponTitle": "カラー"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#blogTitle') to be visible\u001b[22m\n",
+    "postResult": null
+  },
+  {
+    "id": "post_mmyf8jdk_bf1005b2",
+    "createdAt": "2026-03-20T04:51:04.088Z",
+    "updatedAt": "2026-03-20T05:02:37.818Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmyf8jdj_29e7cc7f",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmyf8jdf_f6737906/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmyf8jdf_f6737906/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-15",
+      "couponTitle": "トリートメント"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "Salon Board のログインページに接続できませんでした。ブラウザで https://salonboard.com/login/ が開けるか確認してください。",
+    "postResult": null
+  },
+  {
+    "id": "post_mmyf86we_f0879d6a",
+    "createdAt": "2026-03-20T04:50:47.918Z",
+    "updatedAt": "2026-03-20T04:50:59.301Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmyf86wd_70a108fc",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmyf86wa_5e0692cc/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmyf86wa_5e0692cc/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-15",
+      "couponTitle": "トリートメント"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForTimeout: Target page, context or browser has been closed",
+    "postResult": null
+  },
+  {
+    "id": "post_mmyf7zz4_86def26e",
+    "createdAt": "2026-03-20T04:50:38.944Z",
+    "updatedAt": "2026-03-20T04:51:37.977Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmyf7zyy_00bafd6d",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmyf7zyu_0d473059/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmyf7zyu_0d473059/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "coupon-text-15",
+      "couponTitle": "トリートメント"
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForTimeout: Target page, context or browser has been closed",
+    "postResult": null
+  },
+  {
+    "id": "post_mmyf0v4d_9bb0de59",
+    "createdAt": "2026-03-20T04:45:06.061Z",
+    "updatedAt": "2026-03-20T04:47:48.257Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmyf0v4c_cae00bbe",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmyf0v47_8b3a8bb7/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmyf0v47_8b3a8bb7/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistId": "T001072622",
+      "stylistName": "鳥井原　隼人",
+      "couponId": "",
+      "couponTitle": ""
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "Salon Board の画面読み込みがタイムアウトしました。通信状況を確認して、もう一度試してください。",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxbo9ak_9aa7a4e9",
+    "createdAt": "2026-03-19T10:23:32.876Z",
+    "updatedAt": "2026-03-19T10:26:01.749Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxbo9aj_9f23db6c",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxbo9ag_71f6db4e/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmxbo9ag_71f6db4e/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistName": "鳥井原　隼人",
+      "couponTitle": ""
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('登録反映、投稿', { exact: true })\u001b[22m\n",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxbo26a_5ae81e52",
+    "createdAt": "2026-03-19T10:23:23.650Z",
+    "updatedAt": "2026-03-19T10:23:23.655Z",
+    "status": "draft_ready",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxbo269_740e7620",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxbo262_170b38ab/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmxbo262_170b38ab/01-img_0139.jpg"
+      }
+    ],
+    "salonOptions": {
+      "stylistName": "鳥井原　隼人",
+      "couponTitle": ""
+    },
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low",
+      "generationMode": "demo"
+    },
+    "error": null,
+    "postResult": null
+  },
+  {
+    "id": "post_mmxazdo8_c7c2fca6",
+    "createdAt": "2026-03-19T10:04:12.152Z",
+    "updatedAt": "2026-03-19T10:06:54.085Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxazdo7_61d3524d",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxazdnz_8e3a46c4/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmxazdnz_8e3a46c4/01-img_0139.jpg"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL04",
+      "categoryLabel": "おすすめメニュー",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('登録反映、投稿', { exact: true })\u001b[22m\n",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxaczx0_8e8ed4ca",
+    "createdAt": "2026-03-19T09:46:47.892Z",
+    "updatedAt": "2026-03-19T09:48:30.426Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxaczx0_9528b6db",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxaczww_68631c93/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmxaczww_68631c93/01-img_0139.jpg"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForFunction: Timeout 30000ms exceeded.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxaac5u_b13a4c22",
+    "createdAt": "2026-03-19T09:44:43.794Z",
+    "updatedAt": "2026-03-19T09:46:25.545Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxaac5t_b4b93768",
+        "fileName": "01-img_7117.heic",
+        "mimeType": "image/heic",
+        "size": 3034284,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxaac4q_53b0e321/01-img_7117.heic",
+        "publicPath": "/uploads/upload_mmxaac4q_53b0e321/01-img_7117.heic"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL04",
+      "categoryLabel": "おすすめメニュー",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.waitForFunction: Timeout 30000ms exceeded.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxa2e18_126a44d6",
+    "createdAt": "2026-03-19T09:38:32.972Z",
+    "updatedAt": "2026-03-19T09:38:56.139Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxa2e18_f2491b1e",
+        "fileName": "01-img_7117.heic",
+        "mimeType": "image/heic",
+        "size": 3034284,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxa2e09_6a3f69eb/01-img_7117.heic",
+        "publicPath": "/uploads/upload_mmxa2e09_6a3f69eb/01-img_7117.heic"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxa1w7x_d73eea2f",
+    "createdAt": "2026-03-19T09:38:09.883Z",
+    "updatedAt": "2026-03-19T09:49:36.233Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxa1w7t_c9af30fe",
+        "fileName": "01-img_7117.heic",
+        "mimeType": "image/heic",
+        "size": 3034284,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxa1w72_59375313/01-img_7117.heic",
+        "publicPath": "/uploads/upload_mmxa1w72_59375313/01-img_7117.heic"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low"
+    },
+    "error": "page.content: Unable to retrieve content because the page is navigating and changing the content.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmxa0k2x_45c6f4a5",
+    "createdAt": "2026-03-19T09:37:07.497Z",
+    "updatedAt": "2026-03-19T09:37:07.500Z",
+    "status": "draft_ready",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmxa0k2w_8ef9b3c1",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmxa0k2r_118ea3ff/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmxa0k2r_118ea3ff/01-img_0139.jpg"
+      }
+    ],
+    "draft": {
+      "title": "おすすめスタイルのご紹介",
+      "body": "おすすめスタイルのご紹介。\n\n今回はサロンでの仕上がりが伝わるように、質感や雰囲気がイメージしやすいスタイルとしてご紹介しています。\nお写真から伝わるツヤ感やまとまりも、今回のポイントのひとつです。\nメニューや施術内容はお悩みやご希望に合わせてご提案できますので、気になる方はお気軽にご相談ください。\n季節や気分に合わせて少し雰囲気を変えたい時にもおすすめです。\nご来店の際は、なりたいイメージをぜひ気軽にご相談ください。",
+      "categoryCode": "BL11",
+      "categoryLabel": "その他",
+      "suggestedMenu": "",
+      "serviceSummary": "写真から自然に読み取れる範囲で、質感や雰囲気が伝わるスタイルです。",
+      "inferenceConfidence": "low",
+      "generationMode": "demo"
+    },
+    "error": null,
+    "postResult": null
+  },
+  {
+    "id": "post_mmx9w8xp_5bdf990a",
+    "createdAt": "2026-03-19T09:33:46.428Z",
+    "updatedAt": "2026-03-19T09:34:14.735Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmx9w8xn_0b7e0509",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmx9w8xj_5993adc0/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmx9w8xj_5993adc0/01-img_0139.jpg"
+      }
+    ],
+    "draft": null,
+    "error": "OpenAI API quota exceeded. Check your plan and billing.",
+    "postResult": null
+  },
+  {
+    "id": "post_mmx9us59_6de0297b",
+    "createdAt": "2026-03-19T09:32:38.011Z",
+    "updatedAt": "2026-03-19T09:32:58.173Z",
+    "status": "failed",
+    "notes": "",
+    "images": [
+      {
+        "id": "img_mmx9us57_e73d19bf",
+        "fileName": "01-img_0139.jpg",
+        "mimeType": "image/jpeg",
+        "size": 156678,
+        "absolutePath": "/Users/toriiharahayato/Desktop/salon board/server/uploads/upload_mmx9us4u_c7726df3/01-img_0139.jpg",
+        "publicPath": "/uploads/upload_mmx9us4u_c7726df3/01-img_0139.jpg"
+      }
+    ],
+    "draft": null,
+    "error": "OpenAI API quota exceeded. Check your plan and billing.",
+    "postResult": null
+  }
+]

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="スマホで写真を入れるだけで、AIがタイトルと本文を整えてSalon Board投稿までつなげるスタッフ用サイト" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Auto Blog Studio" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23000' width='192' height='192'/%3E%3Ctext x='50%25' y='50%25' font-size='80' fill='%23fff' text-anchor='middle' dy='.3em' font-family='system-ui'%3EAI%3C/text%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%23000' width='180' height='180'/%3E%3Ctext x='50%25' y='50%25' font-size='80' fill='%23fff' text-anchor='middle' dy='.3em' font-family='system-ui'%3EAI%3C/text%3E%3C/svg%3E" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Auto Blog Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-grid">
+          <div class="hero-copy-stack">
+            <p class="eyebrow">Staff Only Salon Board Studio</p>
+            <h1>Auto Blog Studio</h1>
+            <p class="hero-copy">
+              スマホで写真を入れるだけで、AIがタイトルと本文を整えて、Salon Board 投稿までつなげるスタッフ用サイトです。
+            </p>
+            <p class="hero-staff-note">
+              写真追加、下書き確認、投稿結果の確認まで、この画面ひとつで進められます。
+            </p>
+          </div>
+
+          <aside class="hero-status-card">
+            <div class="hero-badges">
+              <span id="staffUserBadge" class="staff-badge">スタッフ確認中...</span>
+              <span id="aiModeBadge" class="runtime-badge">AI mode...</span>
+              <span id="runtimeModeBadge" class="runtime-badge">Loading...</span>
+            </div>
+
+            <div class="hero-status-copy">
+              <span class="hero-status-label">Today&apos;s Flow</span>
+              <strong>写真を入れて内容だけ見たら、あとは裏で投稿。</strong>
+              <p>
+                よく使う操作だけを上に集めています。投稿中や完了は、この画面の履歴と通知で追えます。
+              </p>
+            </div>
+
+            <div class="hero-mini-grid">
+              <article class="hero-mini-card">
+                <span class="hero-mini-label">写真</span>
+                <strong id="heroPhotoCount">0 / 4 枚</strong>
+              </article>
+              <article class="hero-mini-card">
+                <span class="hero-mini-label">投稿者</span>
+                <strong id="heroStylistValue">自動で選択</strong>
+              </article>
+              <article class="hero-mini-card">
+                <span class="hero-mini-label">通知</span>
+                <strong id="heroNotificationValue">履歴で確認</strong>
+              </article>
+            </div>
+
+            <button id="logoutButton" class="button subtle logout-button" type="button">
+              ログアウト
+            </button>
+          </aside>
+        </div>
+
+        <div class="flow-strip">
+          <article class="flow-card">
+            <span class="flow-step">01</span>
+            <strong>写真を追加</strong>
+            <p>カメラでもアルバムでもOK</p>
+          </article>
+          <article class="flow-card">
+            <span class="flow-step">02</span>
+            <strong>AIで下書き</strong>
+            <p>必要な時だけ少し手直し</p>
+          </article>
+          <article class="flow-card">
+            <span class="flow-step">03</span>
+            <strong>裏で投稿</strong>
+            <p>完了は履歴と通知で確認</p>
+          </article>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="panel composer">
+          <div class="panel-head">
+            <div>
+              <p class="section-label">Step 1</p>
+              <h2>写真を追加</h2>
+            </div>
+            <p class="panel-note">最大4枚まで</p>
+          </div>
+
+          <div class="composer-stack">
+            <div class="upload-dropzone">
+              <div class="upload-copy-group">
+                <span class="upload-title">スマホからそのまま写真を追加</span>
+                <span class="upload-copy">
+                  カメラで撮ってすぐ進められます。あとから撮り直した写真だけ外すこともできます。
+                </span>
+              </div>
+
+              <div class="capture-actions">
+                <label class="capture-button capture-primary" for="cameraInput">
+                  カメラで撮る
+                </label>
+                <label class="capture-button capture-secondary" for="imagesInput">
+                  写真を選ぶ
+                </label>
+                <input
+                  id="cameraInput"
+                  type="file"
+                  accept="image/*"
+                  capture="environment"
+                />
+                <input id="imagesInput" type="file" accept="image/*" multiple />
+              </div>
+
+              <div class="upload-stats">
+                <p class="upload-footnote">
+                  最大4枚まで。いま <strong id="selectedCountLabel">0 / 4 枚</strong> 選択中です。
+                  あと <strong id="remainingCountLabel">4</strong> 枚追加できます。
+                </p>
+                <p class="upload-footnote upload-footnote-muted">
+                  投稿対応形式は jpg / jpeg / gif / png です。
+                </p>
+              </div>
+            </div>
+
+            <div class="preview-toolbar">
+              <p class="preview-toolbar-copy">仕上がりが近い順に写真を並べると、文章が自然になりやすいです。</p>
+              <button id="clearPhotosButton" class="button subtle preview-clear" type="button">
+                写真をクリア
+              </button>
+            </div>
+
+            <div id="previewGrid" class="preview-grid"></div>
+
+            <label class="field">
+              <span>補足メモ</span>
+              <textarea
+                id="notesInput"
+                rows="4"
+                placeholder="例: 春っぽいピンクブラウン。髪質改善トリートメントも一緒に紹介したい。"
+              ></textarea>
+            </label>
+          </div>
+
+          <section class="option-block">
+            <div class="panel-head option-head">
+              <div>
+                <p class="section-label">Optional</p>
+                <h3>投稿オプション</h3>
+              </div>
+              <button id="refreshSalonOptionsButton" class="button subtle option-refresh" type="button">
+                選択肢を更新
+              </button>
+            </div>
+
+            <div class="option-grid">
+              <label class="field">
+                <span>投稿者</span>
+                <select id="stylistSelect">
+                  <option value="">Salon Board から読込中...</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>クーポン名</span>
+                <select id="couponSelect">
+                  <option value="">Salon Board から読込中...</option>
+                </select>
+              </label>
+            </div>
+
+            <p id="salonOptionsStatus" class="option-status"></p>
+            <p class="option-copy">
+              投稿者は Salon Board のプルダウン候補と同じ内容を表示します。ログイン中スタッフの表示名やひも付け設定に合う候補があれば自動で入り、クーポンも同期した候補から任意で選べます。
+            </p>
+          </section>
+
+          <div class="action-row composer-actions">
+            <button id="draftButton" class="button primary" type="button">
+              下書きを作る
+            </button>
+            <button id="reviewPostButton" class="button subtle" type="button">
+              確認まで試す
+            </button>
+            <button id="autoPostButton" class="button secondary" type="button">
+              このまま投稿
+            </button>
+          </div>
+
+          <p class="action-helper">
+            「このまま投稿」は裏で進みます。途中の状態や完了結果は下の履歴にまとまります。
+          </p>
+          <p id="statusMessage" class="status-message"></p>
+        </section>
+
+        <section class="panel draft-panel">
+          <div class="panel-head">
+            <div>
+              <p class="section-label">Step 2</p>
+              <h2>AI下書きを確認</h2>
+            </div>
+            <p class="panel-note">本文やタイトルだけ整えたい時に使います</p>
+          </div>
+
+          <div id="draftEmpty" class="empty-state">
+            まずは写真をアップロードして、AIに下書きを作らせてみましょう。
+          </div>
+
+          <div id="draftEditor" class="draft-editor is-hidden">
+            <section id="inferencePanel" class="inference-panel">
+              <div class="inference-card">
+                <span class="inference-label">推定メニュー</span>
+                <strong id="suggestedMenuOutput">未推定</strong>
+              </div>
+              <div class="inference-card">
+                <span class="inference-label">施術内容の見立て</span>
+                <p id="serviceSummaryOutput">未推定</p>
+              </div>
+              <div class="inference-card">
+                <span class="inference-label">推定の強さ</span>
+                <strong id="inferenceConfidenceOutput">low</strong>
+              </div>
+            </section>
+
+            <label class="field">
+              <span>タイトル</span>
+              <input id="titleInput" type="text" maxlength="25" />
+            </label>
+
+            <label class="field">
+              <span>カテゴリ</span>
+              <select id="categorySelect"></select>
+            </label>
+
+            <label class="field">
+              <span>本文</span>
+              <textarea id="bodyInput" rows="12"></textarea>
+            </label>
+
+            <div class="action-row publish-actions">
+              <button id="publishDraftButton" class="button primary" type="button">
+                この内容で投稿する
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section class="panel history-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-label">Recent</p>
+            <h2>投稿履歴</h2>
+          </div>
+          <button id="refreshHistoryButton" class="button subtle" type="button">
+            更新
+          </button>
+        </div>
+
+        <div id="liveStatusCard" class="live-status-card is-hidden">
+          <div class="live-status-head">
+            <span id="liveStatusEyebrow" class="section-label">Now</span>
+            <span id="liveStatusChip" class="status-chip">待機中</span>
+          </div>
+          <strong id="liveStatusTitle">いまの処理</strong>
+          <p id="liveStatusDescription"></p>
+        </div>
+
+        <div id="historySummary" class="history-summary"></div>
+        <div id="historyFilters" class="history-filters"></div>
+
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/service-worker.js')
+          .then((registration) => {
+            console.log('Service Worker registered:', registration);
+          })
+          .catch((error) => {
+            console.log('Service Worker registration failed:', error);
+          });
+      }
+    </script>
+  </body>
+</html>
